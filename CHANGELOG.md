@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### GPU batch physics
+- `bace-gpu`: fixed-capacity Vulkan compute batch for the generic missile and the energy aircraft. Trajectories are checked against `bace-core`. This is the rollout kernel, not a replacement for the Lab or the WASM sim.
+
 ### Studies and learning
 - **Shot log**: `EpisodeOutcome.shots` records every missile of both teams (range, Rmax/Rnez at
   launch, altitudes, target aspect, A-pole, F-pole, time of flight, result).

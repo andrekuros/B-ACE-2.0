@@ -1,0 +1,18 @@
+[package]
+name = "bace-gpu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "GPU batch stepper for the B-ACE generic missile and energy aircraft"
+
+[dependencies]
+bace-core = { path = "../bace-core" }
+# Pins the shared indexmap so naga does not pull 2.15 (hashbrown 0.17, Rust 1.85).
+indexmap = { workspace = true }
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "0.4"
+# 22.x keeps the dependency tree on Rust 1.83. wgpu 23 pulls edition2024 crates.
+wgpu = "=22.1.0"
+
+[dev-dependencies]
+approx = "0.5"
