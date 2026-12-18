@@ -14,6 +14,7 @@ Successor to [B-ACE 1.0](https://github.com/andrekuros/B-ACE) (Godot + TCP/JSON)
 - `bace.record.EpisodeRecorder` to watch your trained Python policies in the Lab
 - Three study-case recipes: WEZ characterization, FSM search, IPPO (shared weights) on NativeVecEnv
 - Vectorized `BaceVecEnv` (`NativeVecEnv`, rayon, `record=false`) and `python -m bace.bench`
+- **GPU batch physics** (`bace-gpu`): a Vulkan compute shader steps many generic-missile flyouts and energy-aircraft ticks at once. `bace-core` stays the reference; the shader is checked against it. With no hardware GPU the same shader runs on Lavapipe.
 - Optional OpenJev tactic head (`examples/openjev`) as a discrete comparison, not a paper result
 
 Blue and red can both be `external` (self-play). Scripted red behaviors are `baseline1`, `duck`, and `fire_once`. Public recipes cap force size at 4v4.
